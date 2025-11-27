@@ -1,0 +1,88 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+body {
+    background: linear-gradient(135deg, #675a8e, #74a91f);
+    background-image: url(../calcus.jpg);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header {
+    width: 100%;
+    height: 60px;
+    background-color: rgb(205, 111, 120);
+}
+
+
+.section {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 300px;
+}
+
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: rgb(205, 111, 120);
+    box-shadow: 0 0 5px rgba(205, 111, 120, 0.5);
+}
+
+
+button {
+    width: 100%;
+    background-color: rgb(205, 111, 120);
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color:rgb(99, 91, 185);
+}
+
+
+#result {
+    margin-top: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(80, 80, 80);
+}
+
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    color: white;
+    padding: 10px 0;
+    font-size: 14px;
+}
